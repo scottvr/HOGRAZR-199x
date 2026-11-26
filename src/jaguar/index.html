@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HOGRAZOR (FATBACK64) — JAGUAR CD PROTOTYPE 0.9.4</title>
+    <link rel="stylesheet" href="./jaguar.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div id="stage">
+      <div id="tv">
+        <canvas id="screen" width="960" height="720" aria-label="Hograzor Jaguar game screen"></canvas>
+      </div>
+      <aside id="pad" aria-label="controller keypad overlay">
+        <div class="overlay-title">HOGRAZOR<span>KEYPAD OVERLAY</span></div>
+        <div class="keys">
+          <button data-key="1"><b>1</b><i>SQUEAL</i></button>
+          <button data-key="2"><b>2</b><i>COMPLY</i></button>
+          <button data-key="3"><b>3</b><i>ROOT</i></button>
+          <button data-key="4" class="smudge"><b>4</b><i>▒▒▒</i></button>
+          <button data-key="5"><b>5</b><i>TREMBLE</i></button>
+          <button data-key="6" class="torn"><b>6</b><i></i></button>
+          <button data-key="7"><b>7</b><i>LOOK AWAY</i></button>
+          <button data-key="8" class="blank"><b>8</b><i></i></button>
+          <button data-key="9" class="blank"><b>9</b><i></i></button>
+          <button data-key="*" class="scratched"><b>*</b><i>~~~</i></button>
+          <button data-key="0"><b>0</b><i>FRANK</i></button>
+          <button data-key="#"><b>#</b><i>REGISTER</i></button>
+        </div>
+        <div class="legend">
+          <div><kbd>←↑↓→</kbd>/<kbd>WASD</kbd> D-PAD</div>
+          <div><kbd>Z</kbd> A &nbsp; <kbd>X</kbd>/<kbd>SPACE</kbd> B &nbsp; <kbd>C</kbd> C</div>
+          <div><kbd>ENTER</kbd>/<kbd>P</kbd> PAUSE &nbsp; <kbd>O</kbd> OPTION (CC)</div>
+          <div><kbd>0-9</kbd> <kbd>-</kbd>=✱ <kbd>=</kbd>=# &nbsp; KEYPAD</div>
+          <div><kbd>M</kbd> MUTE &nbsp; <kbd>[</kbd><kbd>]</kbd> VOLUME</div>
+        </div>
+      </aside>
+    </div>
+
+    <div id="landing">
+      <div class="card">
+        <div class="disc"><div class="hole"></div><div class="label">HOGRAZOR<br /><small>(FATBACK64)</small></div></div>
+        <h1>HOGRAZOR <span>(FATBACK64)</span></h1>
+        <p class="sub">JAGUAR CD &middot; PROTOTYPE BUILD 0.9.4 &middot; NOT FOR RESALE</p>
+        <p class="lore">
+          CD-R dev-station EPROM board playtest prototype.
+          <em>FARMWARE TOOLS &mdash; RETURN TO STOCKTON</em>. Not for release.
+          DO NOT ADVERTISE. return keypad overlay to case.
+        </p>
+        <button id="power" disabled>POWER</button>
+        <p id="progress">READING DISC... 0%</p>
+        <p class="fine">
+          Headphones recommended. The process takes about four minutes. It cannot be paused for long and it cannot be reset.
+          &nbsp;<a href="../">(the 386 shareware version)</a>
+        </p>
+      </div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

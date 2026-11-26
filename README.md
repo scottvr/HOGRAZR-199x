@@ -247,3 +247,13 @@ C:\HOGRAZR>
 >The game was shareware.
 >
 >Meaning somebody expected people to *register* it.
+
+---
+
+### Addendum: the Jaguar CD prototype
+
+>Then, years later, a second box. No art. A gold CD-R with *HOGRAZOR* in marker, a development
+>EPROM board, and a keypad overlay with four of its labels scratched off. Same game. Not the same game.
+
+**The Atari Jaguar CD prototype (build 0.9.4)** is served at `/HOGRAZR-199x/jaguar/`, right next to the
+shareware version. Design notes, controls and the keypad overlay are in [JAGUAR.md](JAGUAR.md).
